@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | CareConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Care<span>Connect</span></a>
+        <div class="nav-buttons">
+            <span>Administrator</span>
+            <button class="register-btn" id="logoutBtn">Logout</button>
+        </div>
+    </nav>
+</header>
+
+<section class="dashboard">
+
+    <div class="dashboard-welcome">
+        <span>ADMINISTRATOR PANEL</span>
+        <h1>Welcome, Admin!</h1>
+        <p>Manage users and monitor CareConnect activities.</p>
+    </div>
+
+    <div class="dashboard-services">
+
+        <div class="dashboard-card">
+            <div>👥</div>
+            <h3>Total Users</h3>
+            <h2 id="totalUsers">0</h2>
+        </div>
+
+        <div class="dashboard-card">
+    <div>👤</div>
+    <h3>Total Customers</h3>
+    <h2 id="totalCustomers">0</h2>
+</div>
+
+        <div class="dashboard-card">
+            <div>🧑‍⚕️</div>
+            <h3>Service Providers</h3>
+            <h2 id="totalProviders">0</h2>
+        </div>
+
+        <div class="dashboard-card">
+            <div>⏳</div>
+            <h3>Pending Approvals</h3>
+            <h2 id="pendingProviders">0</h2>
+        </div>
+
+    </div>
+
+    <div class="dashboard-search">
+        <h2>Provider Approval Requests</h2>
+        <p>Review service providers before allowing them onto CareConnect.</p>
+
+        <div id="pendingList">
+            <p>Loading provider requests...</p>
+        </div>
+    </div>
+
+    <div class="dashboard-search">
+        <h2>Registered Users</h2>
+        <div id="usersList">
+            <p>Registered users will appear here.</p>
+        </div>
+
+<div class="dashboard-search">
+    <h2>All Customer Bookings</h2>
+    <p>Monitor all service bookings made on CareConnect.</p>
+
+    <div id="allBookings">
+        <p>Loading customer bookings...</p>
+    </div>
+</div>
+
+    </div>
+
+</section>
+
+<footer>
+    <h2>Care<span>Connect</span></h2>
+    <p>Connecting people with trusted care providers.</p>
+    <p>&copy; 2026 CareConnect. All Rights Reserved.</p>
+</footer>
+
+<script src="admin.js"></script>
+</body>
+</html>

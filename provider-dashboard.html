@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Provider Dashboard | CareConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Care<span>Connect</span></a>
+        <div class="nav-buttons">
+            <span id="providerName">Service Provider</span>
+            <button class="register-btn" id="logoutBtn">Logout</button>
+        </div>
+    </nav>
+</header>
+
+<section class="dashboard">
+
+    <div class="dashboard-welcome">
+        <span>PROVIDER DASHBOARD</span>
+        <h1>Welcome, <span id="welcomeName">Provider</span>!</h1>
+        <p>Manage your services and connect with customers.</p>
+    </div>
+
+    <div class="dashboard-search">
+        <h2>Account Approval Status</h2>
+        <p id="approvalStatus">Your account approval status will appear here.</p>
+    </div>
+
+    <div class="dashboard-services">
+
+        <div class="dashboard-card">
+            <div>👤</div>
+            <h3>My Profile</h3>
+            <p>View and manage your personal information.</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div>🛠️</div>
+            <h3>My Services</h3>
+            <p>Add and manage the services you provide.</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div>⭐</div>
+            <h3>Customer Reviews</h3>
+            <p>See feedback from your customers.</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div>📩</div>
+            <h3>Customer Enquiries</h3>
+            <p>View enquiries from interested customers.</p>
+        </div>
+
+    </div>
+
+    
+<div class="dashboard-search">
+    <h2>My Service Information</h2>
+    <p>Tell customers about the services you provide.</p>
+
+    <form id="providerForm">
+
+        <label for="serviceName">Type of Service</label>
+        <input type="text" id="serviceName"
+            placeholder="e.g. Home Nursing, Cleaning, Child Care" required>
+
+        <label for="experience">Years of Experience</label>
+        <input type="number" id="experience"
+            placeholder="e.g. 3" min="0" required>
+
+        <label for="serviceArea">Location or Service Area</label>
+        <input type="text" id="serviceArea"
+            placeholder="e.g. Calabar, Cross River State" required>
+
+        <label for="serviceDescription">Description of Your Service</label>
+        <textarea id="serviceDescription" rows="5"
+            placeholder="Describe the services you offer..."
+            required></textarea>
+
+            
+        <button type="submit" class="register-btn">
+            Save Service Information
+        </button>
+
+    </form>
+
+    <div id="providerDetails"></div>
+
+    <div class="dashboard-search">
+    <h2>Customer Bookings</h2>
+    <p>View and manage requests from customers.</p>
+
+    <div id="providerBookings">
+        <p>Your bookings will appear here.</p>
+    </div>
+
+    
+</div>
+</div>
+
+    </div>
+
+</section>
+
+<footer>
+    <h2>Care<span>Connect</span></h2>
+    <p>Connecting people with trusted care providers.</p>
+    <p>&copy; 2026 CareConnect. All Rights Reserved.</p>
+</footer>
+
+<script src="provider.js"></script>
+</body>
+</html>

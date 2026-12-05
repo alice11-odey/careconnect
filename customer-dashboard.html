@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Dashboard | CareConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Care<span>Connect</span></a>
+        <div class="nav-buttons">
+            <span id="customerName">Customer</span>
+            <button class="register-btn" id="logoutBtn">Logout</button>
+        </div>
+    </nav>
+</header>
+
+<section class="dashboard">
+    <div class="dashboard-welcome">
+        <span>YOUR CUSTOMER DASHBOARD</span>
+        <h1>Welcome to CareConnect!</h1>
+        <p>Find trusted professionals to provide the care you need.</p>
+    </div>
+
+    <div class="dashboard-search">
+        <h2>Find the Care You Need</h2>
+        <p>Explore our available care services.</p>
+
+        <div class="search-box">
+    <input
+        type="text"
+        id="serviceSearch"
+        placeholder="Search for a care service or location..."
+    >
+    <button onclick="searchServices()">Search</button>
+</div>
+    </div>
+
+    <h2 class="dashboard-title">Explore Care Services</h2>
+
+    <div class="dashboard-services">
+        <div class="dashboard-card">
+            <div>👵</div>
+            <h3>Elderly Care</h3>
+            <p>Find caregivers for older adults.</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div>👶</div>
+            <h3>Child Care</h3>
+            <p>Find trusted childcare providers.</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div>🏥</div>
+            <h3>Home Nursing</h3>
+            <p>Find home nursing assistance.</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div>🤝</div>
+            <h3>Personal Assistance</h3>
+            <p>Get help with everyday activities.</p>
+        </div>
+    </div>
+
+    <div class="dashboard-search">
+        <h2>Available Care Providers</h2>
+        <p>Browse approved providers and their services.</p>
+
+        <div id="providersList">
+            <p>Available providers will appear here.</p>
+        </div>
+        <div id="bookingSection" class="dashboard-search" style="display: none;">
+
+    <h2>Book a Service Provider</h2>
+
+    <p id="selectedProvider"></p>
+
+    <form id="bookingForm">
+
+        <input type="hidden" id="bookingProviderId">
+
+        <label>Service Required</label>
+        <input type="text" id="bookingService" readonly required>
+
+        <label>Preferred Date</label>
+        <input type="date" id="bookingDate" required>
+
+        <label>Preferred Time</label>
+        <input type="time" id="bookingTime" required>
+
+        <label>Describe the Service You Need</label>
+        <textarea id="bookingDescription"
+            placeholder="Tell the provider what you need..."
+            required></textarea>
+
+        <button type="submit">Submit Booking</button>
+
+        <button type="button"
+            onclick="document.getElementById('bookingSection').style.display='none'">
+            Cancel
+        </button>
+
+    </form>
+
+</div>
+    </div>
+
+    <div class="dashboard-search">
+        <h2>My Bookings</h2>
+        <p>View your service booking requests and their status.</p>
+
+        <div id="customerBookings">
+            <p>Your bookings will appear here.</p>
+        </div>
+    </div>
+
+    <div class="dashboard-search">
+        <h2>My Reviews</h2>
+        <p>Your reviews and feedback will appear here.</p>
+    </div>
+
+</section>
+
+<footer>
+    <h2>Care<span>Connect</span></h2>
+    <p>Connecting people with trusted care providers.</p>
+    <p>&copy; 2026 CareConnect. All Rights Reserved.</p>
+</footer>
+
+<script src="dashboard.js"></script>
+</body>
+</html>
